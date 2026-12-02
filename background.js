@@ -13,7 +13,9 @@ chrome.action.onClicked.addListener((tab) => {
         document.body.style.filter = ""; 
         document.body.setAttribute('data-dark-mode', 'false');
       } else {
+        
         // TURN ON: Set styles
+        
         document.body.style.backgroundColor = "black";
         document.body.style.color = "white";
         
