@@ -3,7 +3,7 @@ chrome.action.onClicked.addListener((tab) => {
     target: { tabId: tab.id },
     func: () => {
 
-      
+    
       // Check if a custom "data attribute" exists to see if mode is ON
       if (document.body.getAttribute('data-dark-mode') === 'true') {
         
