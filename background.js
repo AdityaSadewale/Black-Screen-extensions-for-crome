@@ -15,7 +15,6 @@ chrome.action.onClicked.addListener((tab) => {
       } else {
         
         // TURN ON: Set styles
-        
         document.body.style.backgroundColor = "black";
         document.body.style.color = "white";
         
